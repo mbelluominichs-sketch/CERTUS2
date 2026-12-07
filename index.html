@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#3a56f4">
 <link rel="icon" href="icon-certus-192.png">
 <link rel="apple-touch-icon" href="icon-certus-192.png">
-<script>try{var t=JSON.parse(localStorage.getItem("ci3_theme"));if(t)document.documentElement.dataset.theme=t}catch(e){}try{var k=JSON.parse(localStorage.getItem("ci3_skin"));if(k==="cabina"||k==="overhead")document.documentElement.dataset.skin=k}catch(e){}</script>
+<script>try{var t=JSON.parse(localStorage.getItem("ci3_theme"));if(t)document.documentElement.dataset.theme=t}catch(e){}try{var k=JSON.parse(localStorage.getItem("ci3_skin"));if(k==="cabina"||k==="overhead"||k==="premium")document.documentElement.dataset.skin=k}catch(e){}</script>
 <style>
 :root{--bg:#eef3ff;--card:#fff;--ink:#16254a;--mut:#5f6f94;--line:#d7e0f5;--pri:#3a56f4;--ok:#1fb878;--no:#f2495a;--na:#8b97b3;color-scheme:light dark;box-sizing:border-box}
 @media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#0f1830;--card:#1a2747;--ink:#eaf0ff;--mut:#9fb0d6;--line:#2c3c66;--ok:#3fd596;--no:#ff7381;--na:#9fb0d6}}
@@ -230,6 +230,68 @@ html:root[data-skin="overhead"] canvas{border:2px solid #0b0d0f;box-shadow:inset
 html:root[data-skin="overhead"] img.ph{border:2px solid #0b0d0f}
 }
 </style>
+<style id="skin2">
+/* ===== ESTILO "PREMIUM" (marfil y petróleo, acentos en latón). Se activa con html[data-skin="premium"]. Solo en pantalla: el informe/PDF no cambia ===== */
+@media screen{
+html:root[data-skin="premium"]{--bg:#f4f1ea;--card:#fff;--ink:#16262c;--mut:#55646b;--line:#e4dfd3;--pri:#0f4c5c;--ok:#1f7a55;--no:#c2362f;--na:#5f6d75;--gold:#b8893b;color-scheme:light}
+html:root[data-skin="premium"] body{background-color:#f4f1ea;background-image:radial-gradient(900px 320px at 50% -80px,rgba(15,76,92,.09),transparent);font-family:"Segoe UI Variable","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+html:root[data-skin="premium"] h2,html:root[data-skin="premium"] h3,html:root[data-skin="premium"] header h1,html:root[data-skin="premium"] #dlg h3,html:root[data-skin="premium"] #bye h2{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif}
+html:root[data-skin="premium"] :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html:root[data-skin="premium"] header{background:linear-gradient(135deg,#0f4c5c,#0a3541);border-radius:0 0 20px 20px;border-bottom:2px solid var(--gold);box-shadow:0 10px 24px -12px rgba(8,42,52,.65)}
+html:root[data-skin="premium"] header h1{font-size:1.2rem;letter-spacing:.01em}
+html:root[data-skin="premium"] header small{color:#e3d3a6;opacity:1;font-size:.74rem;letter-spacing:.03em;margin-top:2px}
+html:root[data-skin="premium"] .pill{background:rgba(255,255,255,.12);color:#f3e3b5;border:1px solid rgba(184,137,59,.8);border-radius:999px;padding:7px 14px;font-weight:700;letter-spacing:.02em}
+html:root[data-skin="premium"] .hb button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:999px;min-height:38px;padding:4px 12px;font-size:.78rem;font-weight:600;box-shadow:none}
+html:root[data-skin="premium"] #thm{display:none}
+html:root[data-skin="premium"] .hb{gap:6px}
+html:root[data-skin="premium"] .hello h2{font-size:1.55rem;color:var(--pri)}
+html:root[data-skin="premium"] .tile{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(22,38,44,.06),0 12px 26px -16px rgba(22,38,44,.32)}
+html:root[data-skin="premium"] .tile::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c)}
+html:root[data-skin="premium"] .tile:active{transform:translateY(1px) scale(.985);box-shadow:0 1px 2px rgba(22,38,44,.1)}
+html:root[data-skin="premium"] .tile .ti,html:root[data-skin="premium"] .sh span{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#f4f1ea;box-shadow:inset 0 0 0 2px var(--c);font-size:1.7rem;line-height:1}
+html:root[data-skin="premium"] .tile b{font-size:.95rem;color:var(--ink)}
+html:root[data-skin="premium"] .tile small{color:var(--mut);font-size:.78rem}
+html:root[data-skin="premium"] .tile .done{top:10px;right:10px;width:24px;height:24px;background:var(--ok);color:#fff;font-size:.8rem;box-shadow:0 2px 6px rgba(31,122,85,.4)}
+html:root[data-skin="premium"] .sh{background:#fff;color:var(--ink);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:16px;gap:12px;box-shadow:0 1px 2px rgba(22,38,44,.06),0 12px 26px -16px rgba(22,38,44,.3)}
+html:root[data-skin="premium"] .sh span{width:46px;height:46px;font-size:1.4rem}
+html:root[data-skin="premium"] .sh h2{font-size:1.25rem;color:var(--pri)}
+html:root[data-skin="premium"] .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 1px 2px rgba(22,38,44,.05),0 12px 28px -18px rgba(22,38,44,.3)}
+html:root[data-skin="premium"] .card h3{font-size:1.05rem;color:var(--pri)}
+html:root[data-skin="premium"] .it{border-top:1px solid var(--line)}
+html:root[data-skin="premium"] .it p{font-weight:600;font-size:1rem}
+html:root[data-skin="premium"] .f{color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-size:.7rem;font-weight:700}
+html:root[data-skin="premium"] .in{background:#fbfaf6;border:1px solid #928e7c;border-radius:12px;min-height:52px;font-weight:500;box-shadow:inset 0 1px 2px rgba(22,38,44,.05)}
+html:root[data-skin="premium"] .in:focus{border-color:var(--pri);box-shadow:0 0 0 3px rgba(15,76,92,.2);outline:0}
+html:root[data-skin="premium"] .bn{display:inline-block;background:#f4f1ea;color:var(--pri);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:6px 12px;font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:1.1rem;letter-spacing:.02em}
+html:root[data-skin="premium"] button,html:root[data-skin="premium"] .btn{background:var(--pri);color:#fff;border:0;border-radius:14px;font-weight:600;letter-spacing:.01em;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 16px -8px rgba(15,76,92,.6);transition:background-color .15s,border-color .15s,box-shadow .15s,transform .15s}
+html:root[data-skin="premium"] button:active,html:root[data-skin="premium"] .btn:active{transform:translateY(1px);opacity:.94}
+html:root[data-skin="premium"] .alt{background:#fff;color:var(--pri);border:1.5px solid var(--pri);box-shadow:none}
+html:root[data-skin="premium"] .go{background:linear-gradient(#d3ac52,#b8893b);color:#1f1606;border:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 16px -8px rgba(138,100,32,.7)}
+html:root[data-skin="premium"] .x{background:#fff;color:var(--no);border:1.5px solid rgba(194,54,47,.55);box-shadow:none}
+html:root[data-skin="premium"] .card .btn{background:#fbfaf6;color:var(--ink);border:1px solid #cfc9b8;box-shadow:none}
+html:root[data-skin="premium"] .seg button{background:#fff;border:1.5px solid #cfc9b8;border-radius:14px;font-weight:600;box-shadow:none}
+html:root[data-skin="premium"] .seg [data-v=ok]{color:var(--ok)}html:root[data-skin="premium"] .seg [data-v=no]{color:var(--no)}html:root[data-skin="premium"] .seg [data-v=na]{color:var(--na)}
+html:root[data-skin="premium"] .seg [data-v=ok].on{background:var(--ok);border-color:var(--ok);color:#fff;box-shadow:0 8px 16px -8px rgba(31,122,85,.65)}
+html:root[data-skin="premium"] .seg [data-v=no].on{background:var(--no);border-color:var(--no);color:#fff;box-shadow:0 8px 16px -8px rgba(194,54,47,.65)}
+html:root[data-skin="premium"] .seg [data-v=na].on{background:var(--na);border-color:var(--na);color:#fff;box-shadow:0 8px 16px -8px rgba(95,109,117,.6)}
+html:root[data-skin="premium"] .vt button{background:#fbfaf6;color:var(--ink);border:1.5px solid #cfc9b8;border-radius:14px;box-shadow:none}
+html:root[data-skin="premium"] .vt button.on{background:var(--pri);color:#fff;border-color:var(--pri);box-shadow:0 8px 16px -8px rgba(15,76,92,.6)}
+html:root[data-skin="premium"] img.ph{border:1px solid var(--line);border-radius:14px}
+html:root[data-skin="premium"] canvas{background:#fff;border:1.5px dashed var(--gold);border-radius:14px}
+html:root[data-skin="premium"] #bar{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:8px;gap:8px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 32px -12px rgba(22,38,44,.4);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html:root[data-skin="premium"] #toast{background:#0f2f39;color:#fff;border-left:4px solid var(--gold);border-radius:12px;font-weight:600;box-shadow:0 12px 28px -10px rgba(0,0,0,.5)}
+html:root[data-skin="premium"] #dlg .box{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:18px;box-shadow:0 24px 60px -20px rgba(0,0,0,.55)}
+html:root[data-skin="premium"] #dlg h3{font-size:1.35rem}
+html:root[data-skin="premium"] #pk .sheet{background:#fff;border-top:3px solid var(--gold);border-radius:22px 22px 0 0}
+html:root[data-skin="premium"] #pkl button{background:#fbfaf6;color:var(--ink);border:1px solid #cfc9b8;border-radius:12px;font-weight:500;box-shadow:none}
+html:root[data-skin="premium"] #pkl h4{color:#8a6420;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+html:root[data-skin="premium"] #bye{background:linear-gradient(160deg,#0f4c5c,#082a34)}
+html:root[data-skin="premium"] #bye button{background:linear-gradient(#d3ac52,#b8893b);color:#1f1606}
+html:root[data-skin="premium"] #act .box{border:1px solid var(--line)}
+html:root[data-skin="premium"] #act .dc{color:var(--pri);border:2px dashed var(--gold)}
+}
+@media screen and (prefers-reduced-motion:reduce){html:root[data-skin="premium"] *{transition:none!important}}
+</style>
 </head>
 <body class="lk">
 <div id="splash"><img src="icon-certus-512.png" alt="" width="176" height="176"><b>INSPECCIONES</b><span>Higiene y Seguridad</span></div>
@@ -365,8 +427,8 @@ function setFoto(k,u){if(k==="gal"){S.gal.push({f:u,c:""});persist();toast("Foto
  (S.it[k]=S.it[k]||{}).f=u;persist();toast("Foto agregada");redrawItem(k)}
 const isNight=()=>{const t=document.documentElement.dataset.theme;return t?t==="night":!!(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)};
 function themeBtn(){const b=$("#thm"),n=isNight();b.textContent=n?"☀️ Día":"🌙 Noche";b.setAttribute("aria-label",n?"Cambiar a modo día":"Cambiar a modo noche");skinBtn()}
-let SK=["cabina","overhead"].includes(ld("skin"))?ld("skin"):"clasico";
-function skinBtn(){document.documentElement.dataset.skin=SK;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content={cabina:"#0b0f13",overhead:"#0a0c0e",clasico:"#3a56f4"}[SK];const b=$("#skn");if(b){b.textContent={clasico:"✈️ Cabina",cabina:"🎛️ Overhead",overhead:"🎨 Clásico"}[SK];b.setAttribute("aria-label","Cambiar de estilo visual")}}
+let SK=["cabina","overhead","premium"].includes(ld("skin"))?ld("skin"):"clasico";
+function skinBtn(){document.documentElement.dataset.skin=SK;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content={cabina:"#0b0f13",overhead:"#0a0c0e",premium:"#0f4c5c",clasico:"#3a56f4"}[SK];const b=$("#skn");if(b){b.textContent={clasico:"✈️ Cabina",cabina:"🎛️ Overhead",overhead:"💎 Premium",premium:"🎨 Clásico"}[SK];b.setAttribute("aria-label","Cambiar de estilo visual")}}
 let PK=null;
 const nrm=s=>String(s==null?"":s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
 const PKT={contr:"🏢 Contratista",ciudad:"🏙️ Ciudad",barrio:"🏘️ Barrio"};
@@ -405,7 +467,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
  if(a==="gps")gps(false);
  if(a==="cb")pkOpen(b.dataset.k);
  if(a==="pkx")$("#pk").className="";
- if(a==="skin"){SK={clasico:"cabina",cabina:"overhead",overhead:"clasico"}[SK];sv("skin",SK);skinBtn();toast({cabina:"Estilo cabina activado",overhead:"Estilo overhead activado",clasico:"Estilo clásico activado"}[SK]);return}
+ if(a==="skin"){SK={clasico:"cabina",cabina:"overhead",overhead:"premium",premium:"clasico"}[SK];sv("skin",SK);skinBtn();toast({cabina:"Estilo cabina activado",overhead:"Estilo overhead activado",premium:"Estilo premium activado",clasico:"Estilo clásico activado"}[SK]);return}
  if(a==="theme"){const n=isNight()?"day":"night";document.documentElement.dataset.theme=n;sv("theme",n);themeBtn()}
  if(a==="exit"){ask("Se cierra la app. Lo que cargaste queda guardado en esta tablet.",()=>{persist();try{window.close()}catch(e){}setTimeout(()=>{$("#bye").className="on"},300)},"Salir")}
  if(a==="unbye")$("#bye").className="";

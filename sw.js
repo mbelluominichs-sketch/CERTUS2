@@ -1,4 +1,4 @@
-const C="cs-v9",F=["./","./index.html","./manifest.webmanifest","./icon-certus-192.png","./icon-certus-512.png","./icon-certus-maskable-512.png"];
+const C="cs-v10",F=["./","./index.html","./manifest.webmanifest","./icon-certus-192.png","./icon-certus-512.png","./icon-certus-maskable-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("cs-")&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;
